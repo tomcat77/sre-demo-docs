@@ -41,6 +41,8 @@ while true; do
   done
 done
 ```
+Состояние ошибок и latency PodInfo можно отследить по dashboard в Grafana: `http://localhost:3000/d/adjsnbc/podinfo?orgId=1&from=now-15m&to=now&timezone=browser&refresh=30s`
+
 3. Должен сработать алерт `PodInfoLatencyIncreased` и через 5 мин пользователю `dev` должно прийти уведомление в Telegram
 
 4. В **Grafana/OnCall/Alert groups** должен появиться алерт `PodInfoLatencyIncreased`, в нем ссылка на Runbook `http://localhost:8080/runbooks/http_5xx_rate_high/`
