@@ -16,6 +16,7 @@ Grafana
 ```bash
 kubectl port forward -n monitoring services/mon-grafana 3000:80
 ```
+Пароль от Grafana: r4e3w2q1
 
 Alertmanager
 ```bash
